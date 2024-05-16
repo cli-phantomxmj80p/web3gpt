@@ -4,14 +4,14 @@ import { getAgent, getSharedChat } from "@/app/actions"
 import type { ChatPageProps } from "@/app/page"
 import W3GPTLogo from "@/public/w3gpt-logo-beta.svg"
 
-export const alt = "Web3 GPT"
+export const runtime = "nodejs"
 
+export const alt = "Web3 GPT"
+export const contentType = "image/png"
 export const size = {
   width: 1200,
   height: 630
 }
-
-export const contentType = "image/png"
 
 const interRegular = fetch(new URL("/public/assets/fonts/Inter-Regular.woff", import.meta.url)).then((res) =>
   res.arrayBuffer()
